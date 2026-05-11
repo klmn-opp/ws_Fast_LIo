@@ -1,1 +1,0 @@
-/home/c/ws_Fast_LIO/build/fast_lio/rosidl_generator_py/fast_lio/__init__.py

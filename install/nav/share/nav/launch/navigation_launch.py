@@ -1,1 +1,0 @@
-/home/c/ws_Fast_LIO/src/nav/launch/navigation_launch.py

@@ -1,4 +1,0 @@
-Invoking command in '/home/c/ws_Fast_LIO/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/c/ws_Fast_LIO/src/FAST_LIO -DCMAKE_INSTALL_PREFIX=/home/c/ws_Fast_LIO/install/fast_lio
-Invoked command in '/home/c/ws_Fast_LIO/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/c/ws_Fast_LIO/src/FAST_LIO -DCMAKE_INSTALL_PREFIX=/home/c/ws_Fast_LIO/install/fast_lio
-Invoking command in '/home/c/ws_Fast_LIO/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/fast_lio -- -j16 -l16
-Invoked command in '/home/c/ws_Fast_LIO/build/fast_lio' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/fast_lio -- -j16 -l16
