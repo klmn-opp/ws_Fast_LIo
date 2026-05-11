@@ -1,0 +1,1 @@
+/home/c/ws_Fast_LIO/build/fast_lio/ament_cmake_environment_hooks/local_setup.zsh

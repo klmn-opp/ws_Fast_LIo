@@ -1,0 +1,6 @@
+Invoking command in '/home/c/ws_Fast_LIO/build/pcd2pgm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/c/ws_Fast_LIO/src/pcd2pgm -DCMAKE_INSTALL_PREFIX=/home/c/ws_Fast_LIO/install/pcd2pgm
+Invoked command in '/home/c/ws_Fast_LIO/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/c/ws_Fast_LIO/src/pcd2pgm -DCMAKE_INSTALL_PREFIX=/home/c/ws_Fast_LIO/install/pcd2pgm
+Invoking command in '/home/c/ws_Fast_LIO/build/pcd2pgm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/pcd2pgm -- -j16 -l16
+Invoked command in '/home/c/ws_Fast_LIO/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/pcd2pgm -- -j16 -l16
+Invoking command in '/home/c/ws_Fast_LIO/build/pcd2pgm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/c/ws_Fast_LIO/build/pcd2pgm
+Invoked command in '/home/c/ws_Fast_LIO/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/c/ws_Fast_LIO/build/pcd2pgm

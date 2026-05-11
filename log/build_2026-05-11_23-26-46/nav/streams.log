@@ -1,0 +1,28 @@
+[0.012s] Invoking command in '/home/c/ws_Fast_LIO/build/nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/nav -- -j16 -l16
+[0.064s] Invoked command in '/home/c/ws_Fast_LIO/build/nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/nav -- -j16 -l16
+[0.076s] Invoking command in '/home/c/ws_Fast_LIO/build/nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/c/ws_Fast_LIO/build/nav
+[0.085s] -- Install configuration: ""
+[0.085s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/ament_index/resource_index/package_run_dependencies/nav
+[0.085s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/ament_index/resource_index/parent_prefix_path/nav
+[0.085s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/environment/ament_prefix_path.sh
+[0.085s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/environment/ament_prefix_path.dsv
+[0.086s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/environment/path.sh
+[0.086s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/environment/path.dsv
+[0.086s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/local_setup.bash
+[0.086s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/local_setup.sh
+[0.086s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/local_setup.zsh
+[0.086s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/local_setup.dsv
+[0.086s] -- Installing: /home/c/ws_Fast_LIO/install/nav/share/nav/package.dsv
+[0.086s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/ament_index/resource_index/packages/nav
+[0.087s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/cmake/navConfig.cmake
+[0.087s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/cmake/navConfig-version.cmake
+[0.087s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/package.xml
+[0.087s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/config
+[0.087s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/config/nav2_params.yaml
+[0.087s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/launch
+[0.087s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/launch/navigation_launch.py
+[0.087s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/maps
+[0.087s] -- Installing: /home/c/ws_Fast_LIO/install/nav/share/nav/maps/my_final_map3.pgm
+[0.088s] -- Installing: /home/c/ws_Fast_LIO/install/nav/share/nav/maps/my_final_map.pgm
+[0.088s] -- Up-to-date: /home/c/ws_Fast_LIO/install/nav/share/nav/maps/my_final_map.yaml
+[0.089s] Invoked command in '/home/c/ws_Fast_LIO/build/nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/c/ws_Fast_LIO/build/nav

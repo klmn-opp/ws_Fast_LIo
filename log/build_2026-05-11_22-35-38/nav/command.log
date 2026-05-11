@@ -1,0 +1,6 @@
+Invoking command in '/home/c/ws_Fast_LIO/build/nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/c/ws_Fast_LIO/src/nav -DCMAKE_INSTALL_PREFIX=/home/c/ws_Fast_LIO/install/nav
+Invoked command in '/home/c/ws_Fast_LIO/build/nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/c/ws_Fast_LIO/src/nav -DCMAKE_INSTALL_PREFIX=/home/c/ws_Fast_LIO/install/nav
+Invoking command in '/home/c/ws_Fast_LIO/build/nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/nav -- -j16 -l16
+Invoked command in '/home/c/ws_Fast_LIO/build/nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/nav -- -j16 -l16
+Invoking command in '/home/c/ws_Fast_LIO/build/nav': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/c/ws_Fast_LIO/build/nav
+Invoked command in '/home/c/ws_Fast_LIO/build/nav' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/c/ws_Fast_LIO/build/nav

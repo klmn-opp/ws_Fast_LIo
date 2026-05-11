@@ -1,0 +1,33 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found nav2_bringup: 1.1.20 (/opt/ros/humble/share/nav2_bringup/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/c/ws_Fast_LIO/build/nav
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/ament_index/resource_index/package_run_dependencies/nav
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/ament_index/resource_index/parent_prefix_path/nav
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/environment/ament_prefix_path.sh
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/environment/ament_prefix_path.dsv
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/environment/path.sh
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/environment/path.dsv
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/local_setup.bash
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/local_setup.sh
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/local_setup.zsh
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/local_setup.dsv
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/package.dsv
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/ament_index/resource_index/packages/nav
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/cmake/navConfig.cmake
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/cmake/navConfig-version.cmake
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/package.xml
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/config/nav2_params.yaml
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/launch/navigation_launch.py
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/maps/my_final_map.pgm
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/maps/my_final_map.yaml
+-- Symlinking: /home/c/ws_Fast_LIO/install/nav/share/nav/maps/my_final_map3.pgm

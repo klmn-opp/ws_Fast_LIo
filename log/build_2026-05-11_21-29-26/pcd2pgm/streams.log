@@ -1,0 +1,131 @@
+[0.018s] Invoking command in '/home/c/ws_Fast_LIO/build/pcd2pgm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/c/ws_Fast_LIO/src/pcd2pgm -DCMAKE_INSTALL_PREFIX=/home/c/ws_Fast_LIO/install/pcd2pgm
+[0.182s] -- The C compiler identification is GNU 11.4.0
+[0.296s] -- The CXX compiler identification is GNU 11.4.0
+[0.311s] -- Detecting C compiler ABI info
+[0.416s] -- Detecting C compiler ABI info - done
+[0.426s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.428s] -- Detecting C compile features
+[0.429s] -- Detecting C compile features - done
+[0.435s] -- Detecting CXX compiler ABI info
+[0.554s] -- Detecting CXX compiler ABI info - done
+[0.567s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.568s] -- Detecting CXX compile features
+[0.568s] -- Detecting CXX compile features - done
+[0.573s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.788s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.076s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.084s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.099s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.119s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.145s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.213s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.218s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.347s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.381s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.429s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.448s] -- Looking for pthread.h
+[1.554s] -- Looking for pthread.h - found
+[1.554s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.650s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.652s] -- Found Threads: TRUE  
+[1.908s] -- Checking for module 'eigen3'
+[1.927s] --   Found eigen3, version 3.4.0
+[1.974s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.974s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.032s] -- Checking for module 'flann'
+[2.051s] --   Found flann, version 1.9.1
+[2.103s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[2.103s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[3.462s] -- Checking for module 'libusb-1.0'
+[3.482s] --   Found libusb-1.0, version 1.0.25
+[3.532s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[3.535s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.616s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[3.826s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[3.835s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.845s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[4.061s] -- Found Qhull version 8.0.2
+[4.272s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.478s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[4.482s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[4.484s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[4.485s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[4.486s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[4.487s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[4.488s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[4.489s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[4.491s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[4.492s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[4.493s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[4.494s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[4.496s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[4.497s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[4.499s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[4.500s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[4.501s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[4.503s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[4.505s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[4.506s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[4.507s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[4.508s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[4.509s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[4.510s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[4.511s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[4.554s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[4.557s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[4.557s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.684s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.709s] -- Added test 'clang_format' to check C / C++ code style
+[4.713s] -- Added test 'clang_tidy' to check C / C++ code style
+[4.714s] -- Added test 'black' to check Python code style
+[4.715s] -- Added test 'xmllint' to check XML markup files
+[4.716s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.721s] -- Configuring done
+[4.834s] -- Generating done
+[4.851s] -- Build files have been written to: /home/c/ws_Fast_LIO/build/pcd2pgm
+[4.871s] Invoked command in '/home/c/ws_Fast_LIO/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/c/ws_Fast_LIO/src/pcd2pgm -DCMAKE_INSTALL_PREFIX=/home/c/ws_Fast_LIO/install/pcd2pgm
+[4.875s] Invoking command in '/home/c/ws_Fast_LIO/build/pcd2pgm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/pcd2pgm -- -j16 -l16
+[4.950s] [ 25%] [32mBuilding CXX object CMakeFiles/pcd2pgm.dir/src/pcd2pgm.cpp.o[0m
+[4.952s] [ 50%] [32mBuilding CXX object CMakeFiles/pcd2pgm_node.dir/rclcpp_components/node_main_pcd2pgm_node.cpp.o[0m
+[9.268s] [ 75%] [32m[1mLinking CXX executable pcd2pgm_node[0m
+[9.490s] [ 75%] Built target pcd2pgm_node
+[19.396s] [100%] [32m[1mLinking CXX shared library libpcd2pgm.so[0m
+[20.856s] [100%] Built target pcd2pgm
+[20.875s] Invoked command in '/home/c/ws_Fast_LIO/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/c/ws_Fast_LIO/build/pcd2pgm -- -j16 -l16
+[20.891s] Invoking command in '/home/c/ws_Fast_LIO/build/pcd2pgm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/c/ws_Fast_LIO/build/pcd2pgm
+[20.904s] -- Install configuration: ""
+[20.905s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/lib/pcd2pgm/pcd2pgm_node
+[20.906s] -- Set runtime path of "/home/c/ws_Fast_LIO/install/pcd2pgm/lib/pcd2pgm/pcd2pgm_node" to ""
+[20.906s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/include/pcd2pgm
+[20.906s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/include/pcd2pgm/pcd2pgm
+[20.906s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/include/pcd2pgm/pcd2pgm/pcd2pgm.hpp
+[20.906s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/environment/library_path.sh
+[20.906s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/environment/library_path.dsv
+[20.906s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/lib/libpcd2pgm.so
+[20.910s] -- Set runtime path of "/home/c/ws_Fast_LIO/install/pcd2pgm/lib/libpcd2pgm.so" to ""
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/config
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/config/pcd2pgm.yaml
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/launch
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/launch/pcd2pgm_launch.py
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/rviz
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/rviz/pcd2pgm.rviz
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/ament_index/resource_index/package_run_dependencies/pcd2pgm
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/ament_index/resource_index/parent_prefix_path/pcd2pgm
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/environment/ament_prefix_path.sh
+[20.910s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/environment/ament_prefix_path.dsv
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/environment/path.sh
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/environment/path.dsv
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/local_setup.bash
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/local_setup.sh
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/local_setup.zsh
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/local_setup.dsv
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/package.dsv
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/ament_index/resource_index/packages/pcd2pgm
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/ament_index/resource_index/rclcpp_components/pcd2pgm
+[20.911s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_dependencies-extras.cmake
+[20.912s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_include_directories-extras.cmake
+[20.912s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/cmake/ament_cmake_export_libraries-extras.cmake
+[20.912s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/cmake/pcd2pgmConfig.cmake
+[20.912s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/cmake/pcd2pgmConfig-version.cmake
+[20.912s] -- Installing: /home/c/ws_Fast_LIO/install/pcd2pgm/share/pcd2pgm/package.xml
+[20.914s] Invoked command in '/home/c/ws_Fast_LIO/build/pcd2pgm' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/c/ws_Fast_LIO/build/pcd2pgm
